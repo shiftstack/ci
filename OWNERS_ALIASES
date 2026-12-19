@@ -2,20 +2,13 @@
 
 aliases:
   openstack-approvers:
-    - MiguelCarpio
-    - dkokkino
     - gryf
     - imatza-rh
-    - itzikb-redhat
     - mandre
-    - rlobillo
     - stephenfin
   openstack-reviewers:
-    - MiguelCarpio
-    - dkokkino
-    - gryf
-    - imatza-rh
-    - itzikb-redhat
-    - mandre
-    - rlobillo
-    - stephenfin
+    - chenwng
+    - danchild
+    - dlaw4608
+    - IlanZuckerman
+    - winiciusallan
